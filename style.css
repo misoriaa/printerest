@@ -37,7 +37,7 @@ body.dark-theme {
 
 button {
     background-color: #5272be;
-    border: 1px solid #0c3596 3px;
+    border: 1px solid #0c3596;
     border-radius: 20px;
 }
 
@@ -72,7 +72,7 @@ nav {
 .links {
     display: flex;
     align-items: center;
-    gap: 10vw;
+    gap: 3vw;
 }
 
 .material-symbols-outlined {
@@ -88,7 +88,8 @@ footer {
 
 }
 
-section {
+section,
+.gallery {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -152,7 +153,7 @@ main img {
     }
 
     .links {
-        gap: 5vw;
+        gap: 2vw;
     }
 
     .material-symbols-outlined {
