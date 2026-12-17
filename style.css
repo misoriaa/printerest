@@ -195,3 +195,166 @@ main img {
     }
 
 }
+/* Стабильная геометрия изображений и доступные элементы управления. */
+@font-face {
+    font-family: 'Material Symbols Outlined';
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url('assets/material-symbols.woff2') format('woff2');
+}
+
+:root {
+    --text-color: #f4f7ff;
+    --h1-color: #ffe6a1;
+    --nav-bg: #3e5da7ed;
+}
+
+html {
+    font-size: var(--base-font-size);
+}
+
+* {
+    color: inherit;
+}
+
+body {
+    color: var(--text-color);
+}
+
+nav, main, footer {
+    background-color: var(--nav-bg);
+}
+
+nav {
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: clamp(8px, 2vw, 32px);
+}
+
+nav a, footer a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+    min-width: 32px;
+    padding: 2px 6px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    gap: 4px;
+}
+
+button {
+    color: #fff;
+    background-color: #24478e;
+    border-color: #16356f;
+    min-width: 32px;
+    min-height: 32px;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    font-weight: 700;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: 300;
+    font-style: normal;
+    line-height: 1;
+    white-space: nowrap;
+    font-feature-settings: 'liga';
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 4px;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #ffe6a1;
+    outline-offset: 3px;
+}
+
+.gallery .card {
+    width: 15%;
+    flex: 0 0 auto;
+    align-items: flex-start;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+img.sirota {
+    height: auto;
+}
+
+@media screen and (max-width: 1130px) and (min-width: 501px) {
+    .gallery .card {
+        width: 20%;
+    }
+
+    .material-symbols-outlined {
+        width: 2.25rem;
+        height: 2.25rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    nav {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) repeat(3, auto);
+        gap: 6px;
+    }
+
+    nav .logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    nav .links {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        gap: 4px;
+    }
+
+    nav .theme-toggle {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    nav .incr {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    nav .decr {
+        grid-column: 4;
+        grid-row: 1;
+    }
+
+    .material-symbols-outlined {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .gallery .card {
+        width: 35%;
+    }
+}
